@@ -1,0 +1,18 @@
+# Personal config - stays on your machine
+config.md
+
+# Memory files - personal data, never shared
+memory/approved-drafts.md
+memory/rejected-drafts.md
+memory/performance-log.md
+memory/voice-examples.md
+memory/trend-log.md
+
+# Keep the memory folder in the repo
+!memory/.gitkeep
+
+# OS and editor
+.DS_Store
+.env
+*.env
+*.log
